@@ -1,0 +1,71 @@
+{
+    "timestamp": "2025-04-11 10:17:39",
+    "model_type": "ManualTCN_Attention_LSTM_ClassWgt",
+    "config": {
+        "ATTENTION_HEADS": 4,
+        "ATTENTION_KEY_DIM": 64,
+        "BATCH_SIZE": 32,
+        "DATA_DIR": "dataset",
+        "DROPOUT_RATE": 0.4,
+        "EARLY_STOPPING_PATIENCE": 10,
+        "EMBEDDING_DIM": 300,
+        "FASTTEXT_SUPERVISED_EPOCHS": 50,
+        "FASTTEXT_SUPERVISED_LR": 0.01,
+        "LEARNING_RATE": 0.001,
+        "LIME_NUM_FEATURES": 15,
+        "LIME_NUM_SAMPLES": 1000,
+        "LOG_DIR": "logs",
+        "LSTM_DROPOUT": 0.2,
+        "LSTM_RECURRENT_DROPOUT": 0.2,
+        "LSTM_UNITS_1": 80,
+        "LSTM_UNITS_2": 30,
+        "MAX_EPOCHS": 30,
+        "MAX_SEQUENCE_LENGTH": 200,
+        "MODEL_DIR": "models",
+        "REGULARIZATION": 0.0,
+        "SEED": 42,
+        "SPACY_MODEL": "en_core_web_md",
+        "TCN_ACTIVATION": "relu",
+        "TCN_DILATIONS": [
+            1,
+            2,
+            4,
+            8
+        ],
+        "TCN_DROPOUT_RATE": 0.2,
+        "TCN_FILTERS": 64,
+        "TCN_KERNEL_SIZE": 3,
+        "TCN_STACKS": 1,
+        "TEXT_CLEANING_REGEX": "http\\S+|www\\S+|@\\w+|\\d+|<.*?>",
+        "UNDERSAMPLING_TARGET_RATIO": 1.5
+    },
+    "optimal_threshold": 0.23000000000000004,
+    "accuracy": 0.8873513513513513,
+    "precision_macro": 0.8542932648579973,
+    "recall_macro": 0.8378494466874904,
+    "f1_macro": 0.8455545706969887,
+    "precision_fake": 0.7927170868347339,
+    "recall_fake": 0.7395470383275261,
+    "f1_fake": 0.765209553853087,
+    "support_fake": 1148,
+    "precision_real": 0.9158694428812606,
+    "recall_real": 0.9361518550474547,
+    "f1_real": 0.9258995875408903,
+    "support_real": 3477,
+    "confusion_matrix": {
+        "tn": 849,
+        "fp": 299,
+        "fn": 222,
+        "tp": 3255
+    },
+    "confusion_matrix_array": [
+        [
+            849,
+            299
+        ],
+        [
+            222,
+            3255
+        ]
+    ]
+}
